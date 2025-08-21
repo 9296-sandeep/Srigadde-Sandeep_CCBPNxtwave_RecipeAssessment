@@ -1,0 +1,10 @@
+
+pip install fastapi uvicorn psycopg2-binary sqlalchemy pydantic
+
+
+uvicorn main:app --reload
+
+
+urls:
+curl "http://localhost:8000/api/recipes?page=1&limit=10"
+curl "http://localhost:8000/api/recipes/search?title=pie&rating=>=4.5"
